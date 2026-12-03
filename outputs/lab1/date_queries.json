@@ -1,0 +1,42 @@
+{
+  "json_date": "2024-08-19",
+  "json_rows": [
+    {
+      "date": "2024-08-19",
+      "max_temperature": 30.0,
+      "min_temperature": 21.0,
+      "precipitation": 5.0,
+      "wind_speed": 10.0,
+      "humidity": 70,
+      "weather_description": "Light rain"
+    }
+  ],
+  "csv_date_18th_row": "1997-1-18",
+  "csv_rows": [
+    {
+      "CET": "1997-1-18",
+      "Max TemperatureC": 6.0,
+      "Mean TemperatureC": 3.0,
+      "Min TemperatureC": 2.0,
+      "Dew PointC": 6.0,
+      "MeanDew PointC": 4.0,
+      "Min DewpointC": 2.0,
+      "Max Humidity": 100.0,
+      " Mean Humidity": 98.0,
+      " Min Humidity": 93.0,
+      " Max Sea Level PressurehPa": 1022,
+      " Mean Sea Level PressurehPa": 1019,
+      " Min Sea Level PressurehPa": 1015,
+      " Max VisibilityKm": 10.0,
+      " Mean VisibilityKm": 7.0,
+      " Min VisibilitykM": 3.0,
+      " Max Wind SpeedKm/h": 8,
+      " Mean Wind SpeedKm/h": 2,
+      " Max Gust SpeedKm/h": NaN,
+      "Precipitationmm": 0.0,
+      " CloudCover": 6.0,
+      " Events": "Rain",
+      "WindDirDegrees": 357
+    }
+  ]
+}

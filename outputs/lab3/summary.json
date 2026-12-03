@@ -1,0 +1,297 @@
+{
+  "variant_seed": 18,
+  "regression": [
+    {
+      "task": "co2",
+      "n_rows": 935,
+      "n_train": 748,
+      "n_validation": 187,
+      "features": [
+        "Engine_Size"
+      ],
+      "target": "CO2_Emissions",
+      "validation_scheme": "random 80/20, seed=18",
+      "degree": 3,
+      "cv_rmse_mean": 36.08645661078919,
+      "cv_rmse_std": 2.8272045604147884,
+      "mae": 27.171870256138355,
+      "rmse": 35.582986886313634,
+      "r2": 0.6786642084486288,
+      "candidates": [
+        {
+          "degree": 1,
+          "cv_rmse_mean": 36.341967704036556,
+          "cv_rmse_std": 2.707079334694488
+        },
+        {
+          "degree": 2,
+          "cv_rmse_mean": 36.18632924206946,
+          "cv_rmse_std": 2.7788917834678317
+        },
+        {
+          "degree": 3,
+          "cv_rmse_mean": 36.08645661078919,
+          "cv_rmse_std": 2.8272045604147884
+        }
+      ]
+    },
+    {
+      "task": "ice_cream",
+      "n_rows": 49,
+      "n_train": 39,
+      "n_validation": 10,
+      "features": [
+        "Temperature (°C)"
+      ],
+      "target": "Ice Cream Sales (units)",
+      "validation_scheme": "random 80/20, seed=18",
+      "degree": 3,
+      "cv_rmse_mean": 3.368050666756557,
+      "cv_rmse_std": 0.7331448962839685,
+      "mae": 3.474178671643301,
+      "rmse": 3.8158155313610003,
+      "r2": 0.9151639845631507,
+      "candidates": [
+        {
+          "degree": 1,
+          "cv_rmse_mean": 11.974614293017058,
+          "cv_rmse_std": 1.148991676138202
+        },
+        {
+          "degree": 2,
+          "cv_rmse_mean": 3.61483342029522,
+          "cv_rmse_std": 0.7530958907413001
+        },
+        {
+          "degree": 3,
+          "cv_rmse_mean": 3.368050666756557,
+          "cv_rmse_std": 0.7331448962839685
+        }
+      ]
+    },
+    {
+      "task": "electricity",
+      "n_rows": 52416,
+      "n_train": 41932,
+      "n_validation": 10484,
+      "features": [
+        "Temperature",
+        "Humidity",
+        "WindSpeed"
+      ],
+      "target": "Total_Consumption",
+      "validation_scheme": "chronological 80/20",
+      "degree": 3,
+      "cv_rmse_mean": 15873.470467622863,
+      "cv_rmse_std": 1228.6059394794436,
+      "mae": 11157.665930522782,
+      "rmse": 13336.143359496327,
+      "r2": 0.1066944278097336,
+      "candidates": [
+        {
+          "degree": 1,
+          "cv_rmse_mean": 16020.629121650736,
+          "cv_rmse_std": 1695.4577041215427
+        },
+        {
+          "degree": 2,
+          "cv_rmse_mean": 16059.451777501246,
+          "cv_rmse_std": 2026.7608620137473
+        },
+        {
+          "degree": 3,
+          "cv_rmse_mean": 15873.470467622863,
+          "cv_rmse_std": 1228.6059394794436
+        }
+      ]
+    }
+  ],
+  "heart_classification": {
+    "task": "heart condition label",
+    "n_rows": 302,
+    "train": 241,
+    "validation": 61,
+    "cv_macro_f1": {
+      "logistic_regression": {
+        "mean_macro_f1": 0.8023541164717635,
+        "std": 0.03405140424143739
+      },
+      "rbf_svc": {
+        "mean_macro_f1": 0.7911120494560642,
+        "std": 0.03530999864740382
+      },
+      "random_forest": {
+        "mean_macro_f1": 0.8158429941836417,
+        "std": 0.06698000853821529
+      }
+    },
+    "selected_model": "RandomForestClassifier",
+    "best_params": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "n_estimators": 400
+    },
+    "best_cv_macro_f1": 0.8158429941836417,
+    "validation_accuracy": 0.8852459016393442,
+    "validation_macro_f1": 0.8841248303934871,
+    "validation_roc_auc": 0.9145021645021646,
+    "confusion_matrix": [
+      [
+        24,
+        4
+      ],
+      [
+        3,
+        30
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8727272727272727,
+        "support": 28.0
+      },
+      "1": {
+        "precision": 0.8823529411764706,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.8955223880597015,
+        "support": 33.0
+      },
+      "accuracy": 0.8852459016393442,
+      "macro avg": {
+        "precision": 0.8856209150326797,
+        "recall": 0.8831168831168831,
+        "f1-score": 0.8841248303934871,
+        "support": 61.0
+      },
+      "weighted avg": {
+        "precision": 0.8853530483231543,
+        "recall": 0.8852459016393442,
+        "f1-score": 0.8850590564317014,
+        "support": 61.0
+      }
+    },
+    "interpretation": "Модель прогнозує мітку набору даних і не є клінічним інструментом діагностики."
+  },
+  "review_classification": {
+    "task": "review rating from text",
+    "source_rows": 107018,
+    "sample_rows": 5999,
+    "train": 4799,
+    "validation": 1200,
+    "classes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "cv_macro_f1": {
+      "multinomial_nb": {
+        "cv_macro_f1_mean": 0.17830282473808476,
+        "cv_macro_f1_std": 0.0018023878527201843
+      },
+      "sgd_log_loss": {
+        "cv_macro_f1_mean": 0.33565532969751183,
+        "cv_macro_f1_std": 0.016653104880083296
+      },
+      "linear_svc": {
+        "cv_macro_f1_mean": 0.3550630211265027,
+        "cv_macro_f1_std": 0.014010020568774349
+      }
+    },
+    "selected_model": "linear_svc",
+    "validation_accuracy": 0.7516666666666667,
+    "validation_macro_f1": 0.38032618274726715,
+    "confusion_matrix": [
+      [
+        8,
+        7,
+        3,
+        3,
+        7
+      ],
+      [
+        3,
+        2,
+        6,
+        10,
+        4
+      ],
+      [
+        1,
+        3,
+        12,
+        27,
+        14
+      ],
+      [
+        2,
+        1,
+        13,
+        56,
+        130
+      ],
+      [
+        3,
+        3,
+        7,
+        51,
+        824
+      ]
+    ],
+    "classification_report": {
+      "1": {
+        "precision": 0.47058823529411764,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.35555555555555557,
+        "support": 28.0
+      },
+      "2": {
+        "precision": 0.125,
+        "recall": 0.08,
+        "f1-score": 0.0975609756097561,
+        "support": 25.0
+      },
+      "3": {
+        "precision": 0.2926829268292683,
+        "recall": 0.21052631578947367,
+        "f1-score": 0.24489795918367346,
+        "support": 57.0
+      },
+      "4": {
+        "precision": 0.38095238095238093,
+        "recall": 0.27722772277227725,
+        "f1-score": 0.3209169054441261,
+        "support": 202.0
+      },
+      "5": {
+        "precision": 0.8416751787538305,
+        "recall": 0.9279279279279279,
+        "f1-score": 0.8826995179432244,
+        "support": 888.0
+      },
+      "accuracy": 0.7516666666666667,
+      "macro avg": {
+        "precision": 0.42217974436591943,
+        "recall": 0.3562792504407929,
+        "f1-score": 0.38032618274726715,
+        "support": 1200.0
+      },
+      "weighted avg": {
+        "precision": 0.7144536142527383,
+        "recall": 0.7516666666666667,
+        "f1-score": 0.729180125377138,
+        "support": 1200.0
+      }
+    },
+    "class_balance": {
+      "1": 138,
+      "2": 126,
+      "3": 284,
+      "4": 1012,
+      "5": 4439
+    }
+  }
+}

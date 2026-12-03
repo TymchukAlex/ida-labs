@@ -1,0 +1,71 @@
+{
+  "variant_seed": 18,
+  "scraped_pages": {
+    "chnu": {
+      "url": "https://www.chnu.edu.ua/",
+      "characters": 9021,
+      "preview": "Головна сторінка - Чернівецький національний університет імені Юрія Федьковича Перейти до основного вмісту rector@chnu.edu.ua 58002, Україна, м. Чернівці, вул. Коцюбинського, 2 eng ukr Університет Загальні відомості Про університет Керівництво Факультети "
+    },
+    "web_scraping": {
+      "url": "https://en.wikipedia.org/wiki/Web_scraping",
+      "characters": 31327,
+      "preview": "Web scraping - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to edit Community portal Recent changes Upload file Special page"
+    }
+  },
+  "api": {
+    "status": "ok",
+    "keys": [
+      "authorizations_url",
+      "code_search_url",
+      "commit_search_url",
+      "current_user_authorizations_html_url",
+      "current_user_repositories_url",
+      "current_user_url",
+      "emails_url",
+      "emojis_url",
+      "events_url",
+      "feeds_url",
+      "followers_url",
+      "following_url",
+      "gists_url",
+      "hub_url",
+      "issue_search_url",
+      "issues_url",
+      "keys_url",
+      "label_search_url",
+      "notifications_url",
+      "organization_repositories_url"
+    ]
+  },
+  "json_rows_for_2024_08_19": 1,
+  "csv_18th_record_date": "1997-1-18",
+  "csv_rows_for_18th_record_date": 1,
+  "weather_figures": [
+    "figures\\lab1\\weather_temperatures.png",
+    "figures\\lab1\\weather_temp_humidity.png",
+    "figures\\lab1\\weather_correlations.png"
+  ],
+  "wine_rows": 6497,
+  "wine_missing_values_before": 38,
+  "wine_missing_values_after": 0,
+  "imputer_scores": [
+    {
+      "method": "knn",
+      "mae": 2.0052068092166064
+    },
+    {
+      "method": "median",
+      "mae": 5.759914159671328
+    },
+    {
+      "method": "mean",
+      "mae": 5.776152890488732
+    },
+    {
+      "method": "mode",
+      "mae": 5.858483963867133
+    }
+  ],
+  "selected_imputer": "knn",
+  "scaler": "RobustScaler"
+}

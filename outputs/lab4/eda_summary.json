@@ -1,0 +1,109 @@
+{
+  "data_origin": "Локальний ресурс курсу WA_Fn-UseC_-Telco-Customer-Churn.csv; тема 1.1 Telco Customer Churn із переліку завдання Moodle.",
+  "rows": 7043,
+  "columns": 21,
+  "features": [
+    "customerID",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Churn"
+  ],
+  "duplicates_after_cleaning": 0,
+  "missing_values": {
+    "TotalCharges": 11
+  },
+  "class_balance": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "churn_rate": 0.2653698707936959,
+  "numeric_descriptive_statistics": {
+    "SeniorCitizen": {
+      "count": 7043.0,
+      "mean": 0.1621468124378816,
+      "std": 0.3686116056100131,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "tenure": {
+      "count": 7043.0,
+      "mean": 32.37114865824223,
+      "std": 24.55948102309446,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 7043.0,
+      "mean": 64.76169246059918,
+      "std": 30.090047097678493,
+      "min": 18.25,
+      "25%": 35.5,
+      "50%": 70.35,
+      "75%": 89.85,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 7032.0,
+      "mean": 2283.3004408418656,
+      "std": 2266.771361883145,
+      "min": 18.8,
+      "25%": 401.45,
+      "50%": 1397.475,
+      "75%": 3794.7375,
+      "max": 8684.8
+    }
+  },
+  "iqr_outlier_counts": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0
+  },
+  "research_questions": [
+    "Чи відрізняється розподіл tenure між клієнтами, що залишились, і тими, хто пішов?",
+    "Чи покращують договірні та сервісні ознаки прогноз Churn порівняно з одним tenure?"
+  ],
+  "group_comparison": {
+    "median_tenure_months": {
+      "No": 38.0,
+      "Yes": 10.0
+    },
+    "mean_monthly_charges": {
+      "No": 61.26512369540008,
+      "Yes": 74.44133226324237
+    },
+    "churn_rate_by_internet_service": {
+      "DSL": 0.1895910780669145,
+      "Fiber optic": 0.4189276485788114,
+      "No": 0.07404980340760157
+    }
+  },
+  "preprocessing": [
+    "customerID вилучено як ідентифікатор без прогнозної семантики.",
+    "TotalCharges перетворено на числову ознаку; порожні значення заповнюються медіаною в train Pipeline.",
+    "Категоріальні ознаки one-hot encoded; числові стандартизуються всередині Pipeline.",
+    "Поділ stratified 80/20 із seed=18; усі перетворення навчаються лише на train."
+  ]
+}

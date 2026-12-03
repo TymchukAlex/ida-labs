@@ -1,0 +1,64 @@
+{
+  "variant_seed": 18,
+  "main_text_count": 10,
+  "main_text_lengths": [
+    213,
+    211,
+    220,
+    214,
+    225,
+    212,
+    209,
+    241,
+    217,
+    233
+  ],
+  "main_matrix_shape": [
+    10,
+    10
+  ],
+  "main_matrix_diagonal_min": 0.9999999999999987,
+  "own_text_count": 18,
+  "own_matrix_shape": [
+    18,
+    18
+  ],
+  "own_top_pairs": [
+    {
+      "doc_1": 4,
+      "doc_2": 16,
+      "similarity": 0.17798677560428516,
+      "preview_1": "easy and good",
+      "preview_2": "A good place to start."
+    },
+    {
+      "doc_1": 3,
+      "doc_2": 4,
+      "similarity": 0.1544411769087918,
+      "preview_1": "Under the time constraint, its a good summary!",
+      "preview_2": "easy and good"
+    },
+    {
+      "doc_1": 10,
+      "doc_2": 14,
+      "similarity": 0.1295025173861114,
+      "preview_1": "This is great course. It has a lot of high quality content. This is really cool for anyone who wants",
+      "preview_2": "I liked this course a lot, even I wasn't really a beginner for Python. I learned some really cool st"
+    },
+    {
+      "doc_1": 6,
+      "doc_2": 10,
+      "similarity": 0.12121009547332869,
+      "preview_1": "great course, finally understand what spark is all about!",
+      "preview_2": "This is great course. It has a lot of high quality content. This is really cool for anyone who wants"
+    },
+    {
+      "doc_1": 3,
+      "doc_2": 16,
+      "similarity": 0.11629453547571825,
+      "preview_1": "Under the time constraint, its a good summary!",
+      "preview_2": "A good place to start."
+    }
+  ],
+  "note": "Схожість вимірює збіг термінів, а не семантичну тотожність; порожній після очищення текст має нульовий вектор."
+}

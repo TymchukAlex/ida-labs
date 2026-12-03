@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "keys": [
+    "authorizations_url",
+    "code_search_url",
+    "commit_search_url",
+    "current_user_authorizations_html_url",
+    "current_user_repositories_url",
+    "current_user_url",
+    "emails_url",
+    "emojis_url",
+    "events_url",
+    "feeds_url",
+    "followers_url",
+    "following_url",
+    "gists_url",
+    "hub_url",
+    "issue_search_url",
+    "issues_url",
+    "keys_url",
+    "label_search_url",
+    "notifications_url",
+    "organization_repositories_url"
+  ]
+}

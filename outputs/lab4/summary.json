@@ -1,0 +1,204 @@
+{
+  "project": "Telco Customer Churn",
+  "variant": 18,
+  "eda": {
+    "data_origin": "Локальний ресурс курсу WA_Fn-UseC_-Telco-Customer-Churn.csv; тема 1.1 Telco Customer Churn із переліку завдання Moodle.",
+    "rows": 7043,
+    "columns": 21,
+    "features": [
+      "customerID",
+      "gender",
+      "SeniorCitizen",
+      "Partner",
+      "Dependents",
+      "tenure",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod",
+      "MonthlyCharges",
+      "TotalCharges",
+      "Churn"
+    ],
+    "duplicates_after_cleaning": 0,
+    "missing_values": {
+      "TotalCharges": 11
+    },
+    "class_balance": {
+      "No": 5174,
+      "Yes": 1869
+    },
+    "churn_rate": 0.2653698707936959,
+    "numeric_descriptive_statistics": {
+      "SeniorCitizen": {
+        "count": 7043.0,
+        "mean": 0.1621468124378816,
+        "std": 0.3686116056100131,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "tenure": {
+        "count": 7043.0,
+        "mean": 32.37114865824223,
+        "std": 24.55948102309446,
+        "min": 0.0,
+        "25%": 9.0,
+        "50%": 29.0,
+        "75%": 55.0,
+        "max": 72.0
+      },
+      "MonthlyCharges": {
+        "count": 7043.0,
+        "mean": 64.76169246059918,
+        "std": 30.090047097678493,
+        "min": 18.25,
+        "25%": 35.5,
+        "50%": 70.35,
+        "75%": 89.85,
+        "max": 118.75
+      },
+      "TotalCharges": {
+        "count": 7032.0,
+        "mean": 2283.3004408418656,
+        "std": 2266.771361883145,
+        "min": 18.8,
+        "25%": 401.45,
+        "50%": 1397.475,
+        "75%": 3794.7375,
+        "max": 8684.8
+      }
+    },
+    "iqr_outlier_counts": {
+      "tenure": 0,
+      "MonthlyCharges": 0,
+      "TotalCharges": 0
+    },
+    "research_questions": [
+      "Чи відрізняється розподіл tenure між клієнтами, що залишились, і тими, хто пішов?",
+      "Чи покращують договірні та сервісні ознаки прогноз Churn порівняно з одним tenure?"
+    ],
+    "group_comparison": {
+      "median_tenure_months": {
+        "No": 38.0,
+        "Yes": 10.0
+      },
+      "mean_monthly_charges": {
+        "No": 61.26512369540008,
+        "Yes": 74.44133226324237
+      },
+      "churn_rate_by_internet_service": {
+        "DSL": 0.1895910780669145,
+        "Fiber optic": 0.4189276485788114,
+        "No": 0.07404980340760157
+      }
+    },
+    "preprocessing": [
+      "customerID вилучено як ідентифікатор без прогнозної семантики.",
+      "TotalCharges перетворено на числову ознаку; порожні значення заповнюються медіаною в train Pipeline.",
+      "Категоріальні ознаки one-hot encoded; числові стандартизуються всередині Pipeline.",
+      "Поділ stratified 80/20 із seed=18; усі перетворення навчаються лише на train."
+    ]
+  },
+  "models": {
+    "n_train": 5634,
+    "n_validation": 1409,
+    "seed": 18,
+    "cv_macro_f1": {
+      "logistic_regression": {
+        "mean_macro_f1": 0.7179327764441241,
+        "std": 0.007956828208274988
+      },
+      "random_forest": {
+        "mean_macro_f1": 0.7270372752286451,
+        "std": 0.011764294220004804
+      },
+      "extra_trees": {
+        "mean_macro_f1": 0.71800948593712,
+        "std": 0.007258932087330165
+      }
+    },
+    "tenure_only_baseline_cv_macro_f1": {
+      "mean": 0.618041364870072,
+      "std": 0.013607913979150999
+    },
+    "selected_algorithm": "random_forest",
+    "hyperparameter_search_best_params": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3,
+      "model__n_estimators": 150
+    },
+    "hyperparameter_search_best_cv_macro_f1": 0.7307441883591613,
+    "validation_accuracy": 0.7934705464868701,
+    "validation_precision_yes": 0.5912087912087912,
+    "validation_recall_yes": 0.7192513368983957,
+    "validation_macro_f1": 0.7513349962792948,
+    "validation_roc_auc": 0.8515384019220337,
+    "confusion_matrix": [
+      [
+        849,
+        186
+      ],
+      [
+        105,
+        269
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.889937106918239,
+        "recall": 0.8202898550724638,
+        "f1-score": 0.8536953242835595,
+        "support": 1035.0
+      },
+      "1": {
+        "precision": 0.5912087912087912,
+        "recall": 0.7192513368983957,
+        "f1-score": 0.6489746682750301,
+        "support": 374.0
+      },
+      "accuracy": 0.7934705464868701,
+      "macro avg": {
+        "precision": 0.7405729490635151,
+        "recall": 0.7697705959854297,
+        "f1-score": 0.7513349962792948,
+        "support": 1409.0
+      },
+      "weighted avg": {
+        "precision": 0.8106437143878391,
+        "recall": 0.7934705464868701,
+        "f1-score": 0.7993549940158591,
+        "support": 1409.0
+      }
+    },
+    "algorithm_notes": {
+      "logistic_regression": "Лінійний і найпростіший для пояснення; обмежений лінійною межею рішення.",
+      "random_forest": "Ураховує нелінійності та взаємодії; складніше пояснювати окремий прогноз.",
+      "extra_trees": "Додаткова рандомізація розбиттів знижує дисперсію, але може інакше зміщувати recall рідкісного класу."
+    },
+    "hypothesis_test": {
+      "method": "Точний двосторонній біноміальний тест McNemar на різних прогнозах validation-вибірки",
+      "H0": "Моделі мають однакову ймовірність правильної відповіді серед пар із різними прогнозами.",
+      "H1": "Ймовірності правильної відповіді моделей серед пар із різними прогнозами відрізняються.",
+      "model_1": "random_forest (tuned)",
+      "model_2": "extra_trees",
+      "model_1_only_correct": 62,
+      "model_2_only_correct": 26,
+      "discordant_pairs": 88,
+      "p_value": 0.00015714867103001836,
+      "alpha": 0.05,
+      "decision": "відхилити H0",
+      "interpretation": "Тест порівнює частоту правильних відповідей лише серед пар із різними прогнозами; відсутність значущості не доводить еквівалентність моделей."
+    }
+  }
+}
