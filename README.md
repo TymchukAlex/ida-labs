@@ -7,13 +7,16 @@
 ## Структура
 
 - `assignement-1.ipynb`–`assignement-4.ipynb` — вихідні умови з репозиторію курсу.
-- `lab1_solution.ipynb`, `lab1_solution.py` — розв’язання: scraping, API, пошук за датою, візуалізація погоди, імпутація та масштабування.
-- `lab2_solution.ipynb`, `lab2_solution.py` — розв’язання: очищення текстів, TF-IDF, cosine similarity та теплові карти.
-- `lab3_solution.ipynb`, `lab3_solution.py` — розв’язання: три регресії та дві класифікації.
-- `lab4_solution.ipynb`, `lab4_solution.py` — розв’язання: EDA, прогноз Telco churn, добір параметрів і тест McNemar.
 - `resources/` — початкові файли даних із навчального набору та вибірка для власного текстового аналізу.
 - `outputs/labN/` — метрики, матриці, передбачення та JSON-підсумки.
 - `figures/labN/` — графіки, збережені окремо для кожної роботи.
+
+## Лабораторні роботи
+
+- [Лабораторна №1: збір і візуалізація даних](lab1_solution.ipynb), реалізація — `lab1_solution.py`.
+- [Лабораторна №2: обробка текстів і TF-IDF](lab2_solution.ipynb), реалізація — `lab2_solution.py`.
+- [Лабораторна №3: регресія та класифікація](lab3_solution.ipynb), реалізація — `lab3_solution.py`.
+- [Лабораторна №4: відтік клієнтів Telco](lab4_solution.ipynb), реалізація — `lab4_solution.py`.
 
 ## Запуск
 
